@@ -1,0 +1,14 @@
+/* App.css is deprecated - all styles are now in index.css using Nobel Stone design system */
+
+/* Remove this file's impact by clearing all styles */
+.logo.vite:hover {
+  filter: drop-shadow(0 0 2em #747bff);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafb);
+}
+
+.logo.tauri:hover {
+  filter: drop-shadow(0 0 2em #24c8db);
+}
